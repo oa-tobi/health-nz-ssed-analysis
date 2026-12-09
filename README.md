@@ -17,9 +17,8 @@ against the 95% national benchmark
 
 **Project Resources & Original Works**
 1. [ Full Analytical Report (PDF)](https://github.com/user-attachments/files/36120033/Te.Whatu.Ora.pdf)
-2. Power BI File
-3. Cleaned Excel Dataset
-
+2. [Download Power BI Dashboard (Te Whatu Ora.pbix)](./Te%20Whatu%20Ora.pbix)
+3. [Download Cleaned Dataset (Health NZ Cleaned.csv)](./Health%20NZ%20Cleaned.csv)
 ## Data Structure & Cleaning
 This dataset comprised of 10,000 patient visits across 21 raw variables. Through data manipulation and cleaning in Excel Power Query, it was streamlined to 13 core analytical columns, covering: 
 1. **Flow Metrics:** Arrival Date (2023), Length of Stay (rounded to 30-minute intervals), Triage

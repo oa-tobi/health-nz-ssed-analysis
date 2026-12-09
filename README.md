@@ -1,7 +1,8 @@
 # Health New Zealand (Te Whatu Ora): An Analysis of the 6-Hour Shorter Stays in Emergency Departments (SSED) Target
 Analysis of the Health New Zealand (Te Whatu Ora) 6-hour Shorter Stays in Emergency Departments (SSED) target, patient flow, and bottlenecks.
 
-![Power BI Dashboard Screenshot]<img width="1742" height="980" alt="Screenshot 2026-12-09 215637"
+<img width="1742" height="980" alt="Power BI Dashboard Screenshot" src="https://github.com/user-attachments/assets/6a1099fe-fd45-4ec4-b61d-8984508682c3" />
+
 
 ## Project Background
 Emergency Departments (EDs) serve as the key entry point into the acute care system for Health New Zealand (Te Whatu Ora). Yet, it routinely experiences constant overcrowding and prolonged wait times for patients.
